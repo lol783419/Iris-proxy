@@ -1,0 +1,41 @@
+{
+  "name": "duels-stats-proxy",
+  "version": "1.0.0",
+  "dependencies": {
+    "axios": "^0.27.2",
+    "minecraft-protocol": "^1.62.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  },
+  "description": "Hypixel Duels Stats Proxy",
+  "main": "duels_proxy.js",
+  "bin": "duels_proxy.js",
+  "scripts": {
+    "start": "node duels_proxy.js",
+    "build": "pkg duels_proxy.js --targets node18-win-x64 --output dist/Iris.exe"
+  },
+  "keywords": [
+    "minecraft",
+    "hypixel",
+    "duels",
+    "proxy"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "pkg": {
+    "assets": [
+      "node_modules/minecraft-data/**/*",
+      "node_modules/minecraft-protocol/**/*",
+      "node_modules/axios/**/*",
+      "node_modules/ws/**/*",
+      "stats_formatter.js"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "dist"
+  }
+}
